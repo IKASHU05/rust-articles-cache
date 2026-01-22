@@ -1,0 +1,11 @@
+Requirements:
+- Rust
+- PostgreSQL
+- Redis
+
+Setup:
+1. createdb articles_db
+2. psql articles_db
+3. \i schema.sql
+4. create .env
+5. cargo run
